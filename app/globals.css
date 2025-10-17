@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* === Dark Artistic Theme === */
+:root {
+  --background: #0A0A0A; /* deep black */
+  --foreground: #EDEDED; /* light gray text */
+
+  --accent1: #FF6B00; /* orange */
+  --accent2: #FFD166; /* warm yellow */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Accent text styles */
+.accent {
+  color: var(--accent1);
+}
+
+.accent2 {
+  color: var(--accent2);
+}
+
+/* Optional: make links glow */
+a {
+  color: var(--accent1);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent2);
+}
